@@ -1,0 +1,10 @@
+streamlit
+python-dotenv
+requests
+pillow
+ultralytics
+torch
+torchvision
+streamlit-drawable-canvas
+diskcache
+pydantic
